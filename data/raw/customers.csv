@@ -1,0 +1,10 @@
+id,first_name,last_name,email,birth_date,country,signup_date,amount_spent
+1,Ana,Lopez,ana@example.com,1990-01-05,MX,2024-11-05 10:32:00,120.50
+2,Juan,Perez,juan@example,1985/02/20,MX,2024-11-06 09:10:00,89.10
+3,,Gomez,carlos@example.com,1979-13-40,MX,2024-11-07 12:01:00,200
+3,Carlos,Gomez,carlos@example.com,1979-05-10,MX,2024-11-07 12:01:00,200
+4,Maria,Ruiz,,1992-03-12,CO,2024-11-08 08:00:00,0
+5,Luisa,Diaz,luisa@example.com,1998-07-22,CO,2024-11-09 15:30:00,-10
+6,Pedro,Soto,pedro@example.com,1980-06-30,MX,11-10-2024 10:00,N/A
+7,Roberto,Sol,roberto@example.com,,MX,2024-11-11 18:45:00,45.00
+8,Ana,Lopez,ana@example.com,1990-01-05,MX,2024-11-05 10:32:00,120.50
